@@ -1,0 +1,265 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Document</title> 
+        <style> 
+        @import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        *{
+             padding: 0; 
+             margin: 0;
+             box-sizing: border-box;
+                         } 
+        html{
+            padding:10px;
+        }                 
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0;
+            padding: 0; 
+            background-color:beige;
+            font-family:playfair;
+             } 
+             .topbar{
+                display:flex;
+                background-color:rgb(225, 158, 158);
+                color:black;
+                padding:10px,15px;
+                justify-content:space-between;
+                align-items:center;
+             }
+             .logo{
+                font-size:2.4rem;
+             }
+             .title{
+                font-size:1.6rem;
+                font-weight:600;
+                text-transform:uppercase;
+             }
+             .date{
+                font-size:0.8rem;
+                font-family:Poppins;
+             }
+             .navbar{
+                font-size:1.5rem;
+                margin:20px;
+             }
+             a{
+                text-decoration: none;
+                color:inherit;
+                font-size:inherit;
+             }
+             .navbar nav ul{
+                display:flex;
+                justify-content: center;
+                list-style-type:none;
+                gap:20px;
+                color:#e39c9c;
+                font-size:1.8rem;
+             }
+             .navbar nav ul li a:hover{
+               color:rgb(70, 72, 72);
+               text-decoration:underline;
+             }
+             main{
+                padding:20px;
+                display:flex;
+                gap:20px;
+                flex-wrap:wrap;
+             }
+             aside{
+               flex-grow: 1;
+               border:1px solid #ccc;
+               padding:10px;
+             }
+            .right-content{
+               flex-grow:4;
+               border:1px solid #ccc;
+               padding:10px;
+            }
+            section h2{
+               font-size:2 rem;
+               margin-bottom:10px;
+               text-transform:uppercase;
+               letter-spacing:1px;
+               text-align:center;
+               color:#333;
+            }
+            section p{
+               font-size:1.6 rem;
+               margin-bottom:10px;
+               line-height: 1.5;
+               color:#555;
+            }
+            ul{
+               margin-left:20px;
+            }
+            ul li{
+               font-size:1.4 rem;
+               margin-bottom:5px;
+               color:#555;
+            }
+            table{
+               margin:0 auto;
+            }
+            table th, table td{
+               font-size:1.4 rem;
+               padding:8px, 12px;
+               border:1px solid #444;
+            }
+            input{
+               font-size:1.6rem;
+               padding:8px;
+               margin-bottom:10px;
+               width:100%;
+               border:1px solid#888;
+               border-radius:4px;
+            }
+            label{
+               font-size:1.6rem;
+               display:block;
+               margin-bottom:10px;
+               color:#9999;
+            }
+            textarea{
+               font-size:1.6rem;
+               padding:8px;
+               margin-bottom:10px;
+               width:100%;
+               border:1px solid#888;
+               border-radius:4px;
+            }
+            button{
+               font-size:1.6rem;
+               padding:10px,20px;
+               border:none;
+               border-radius:4px;
+               background-color:blue;
+               color:#fff;
+               cursor:pointer;
+            }
+            img{
+               display:block;
+               margin:0 auto 10px auto;
+               border-radius:8px;
+            }
+            footer{
+               text-align:center;
+               padding:10px;
+               background-color:rgb(21, 21, 21);
+               color:rgba(247, 253, 233, 0.133);
+               margin-top:20px;
+               font-size:1.6rem;
+            }
+             </style>
+              </head>
+               <body>
+                 <header>
+                     <div class="topbar">
+                     <div class="logo">TECHAXIS
+                     </div>
+                     <div class="title">
+                        Welcome to tech axis
+                     </div>
+                     <div class="date">Bhadra-7 2083
+                     </div>
+                     </div>
+                     <div class="navbar">
+                         <nav>
+                             <ul> 
+      <li><a href="index.html">Home</a>
+                                </li>
+                                 <li>
+                                    <a href="about.html">About</a>
+                                </li>
+                                 <li>
+                                    <a href="services.html">Services</a>
+                                </li> 
+                                <li>
+                                    <a href="table.html">Table</a>
+                                </li>
+                                 <li>
+                                    <a href="completesite.html">Complete Site</a>
+                                </li>
+                                 <li>
+                                    <a href="contact.html">Contact</a>
+                                </li> 
+                            </ul>
+                         </nav>
+                         </div>
+                         </header>
+                          <main> 
+                           <h2><aside> Related article </aside> </h2> 
+                           <div class="right-content">
+                            <section>
+                                 <h2>About us</h2> 
+                                 <!-- Inline css --> 
+                                  <p>This is about us section.</p> 
+                                </section>
+                                <section>
+                                     <h2>Our Services</h2> 
+                                     <p>This is our services section.</p>
+                                      <ul> 
+                                        <li>Web Development</li> 
+                                        <li>App Development</li> 
+                                        <li>Digital Marketing</li>
+                                     </ul>
+                                     </section>
+                                      <section>
+                                         <h2>Our Products</h2>
+                                          <p>This is our products section.</p>
+                                           <table>
+                                             <thead>
+                                                 <tr>
+                                                     <th>SN</th>
+                                                      <th>Product Name</th>
+                                                       <th>Description</th> 
+                                                       <th>Price</th>
+                                                     </tr>
+                                                     </thead>
+                                                      <tbody>
+                                                         <tr>
+                                                             <td>1</td>
+                                                              <td>Laptop</td>
+                                                               <td>Dell XPS 15</td>
+                                                                <td>$1,299</td> 
+                                                            </tr>
+                                                             <tr>
+                                                                 <td>2</td>
+                                                                  <td>Smartphone</td> 
+                                                                  <td>iPhone 13</td>
+                                                                   <td>$799</td> 
+                                                                </tr>
+                                                                 <tr>
+                                                                     <td>3</td>
+                                                                      <td>Tablet</td>
+                                                                       <td>iPad Pro</td>
+                                                                        <td>$999</td>
+                                                                     </tr> 
+                                                                    </tbody>
+                                                                 </table>
+                                                                 </section>
+                                                                  <section>
+                                 <h2>Feedback</h2>
+                                    <p>This is feedback form.</p> 
+                                    <form action="/" method="post">
+                                         <label for="name">Name:</label>
+                                          <input type="text" id="name" name="name" required><br><br>
+                                           <label for="email">Email:</label>
+                                            <input type="email" id="email" name="email" required><br><br>
+                                             <label for="message">Message:</label><br>
+                                              <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                                               <button type="submit">Submit Feedback</button> 
+                                            </form> </section> <section>
+                                                 <h2>Gallery</h2>
+                                                  <img src="images/nature.avif" height="200px" width="200px" /> 
+                                                  <p>This is our gallery section.</p> 
+                                                </section>
+                                            </div>
+                                             </main>
+                                              <footer>
+                                                 <p>copy; 2024 Your Company. All rights reserved.</p>
+                                                 </footer> 
+                                                </body> 
+                                                </html>
